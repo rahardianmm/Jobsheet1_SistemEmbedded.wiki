@@ -28,4 +28,5 @@ Gambar 5.1 merupakan susuan pin pada modul ESP32. Pada pin out tersebut terdiri 
 • 10 Sensor sentuh
 • 2 jalur antarmuka UART
 • pin antarmuka I2C, I2S, dan SPI
+![esp321](https://user-images.githubusercontent.com/118638741/202875674-187b4754-64b6-4023-9e1e-dc9992e520f3.png)
 
